@@ -1,0 +1,13 @@
+names:
+  0: crack
+  1: pothole
+
+nc: 2
+
+names_cn:
+  crack: 裂缝
+  pothole: 坑洞
+
+colors:
+  crack: [255, 0, 0]
+  pothole: [0, 255, 0]
